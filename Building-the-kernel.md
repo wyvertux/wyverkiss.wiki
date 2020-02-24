@@ -2,7 +2,7 @@ Building the kernel should generally follow [the KISS guide](https://k1ss.org/pa
 
 The only difference is you'll have to use GNU make, GNU as (both of them are packaged in `gnu` repo directory), and manually specify HOSTCC, CC, and YACC.
 
-You also need to [download a patch](https://lkml.org/lkml/diff/2019/10/29/702/1) that would make it work with byacc instead of bison. (Thanks to E5ten for this)
+You also need to [download a patch](https://lkml.org/lkml/diff/2020/1/30/410/1) that would make it work with byacc instead of bison. (Thanks to E5ten for this)
 
 ```sh
 /path/to/kernelsource $ wget -O byacc.patch https://lkml.org/lkml/diff/2019/10/29/702/1
