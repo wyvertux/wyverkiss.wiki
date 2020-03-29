@@ -1,4 +1,4 @@
-Building the kernel should generally follow [the KISS guide](https://k1ss.org/pages/install#the-kernel).
+Building the kernel should generally follow [the KISS guide](https://k1ss.org/install).
 
 The only difference is you'll have to use GNU make, GNU as (both of them are packaged in `gnu` repo directory), and manually specify HOSTCC, CC, and YACC.
 
