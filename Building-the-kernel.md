@@ -12,4 +12,4 @@ To use `gmake menuconfig`, you may also need `netbsd-curses` (or `ncurses` for i
 
 The command to be invoked should generally be like this:
 
-`gmake HOSTCC=cc CC=cc YACC=yacc -j "$(nproc)"`
+`gmake LLVM=1 YACC=yacc -j "$(nproc)"`
