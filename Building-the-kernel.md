@@ -1,6 +1,6 @@
 Building the kernel should generally follow [the KISS guide](https://k1ss.org/install).
 
-The only difference is you'll have to use GNU make, GNU as (both of them are packaged in `gnu` repo directory), and manually specify HOSTCC, CC, and YACC.
+The only difference is you'll have to use GNU make (and, if kernels < 5.7, GNU as, probably) and manually specify HOSTCC, CC, and YACC.
 
 You also need to [download a patch](https://patchwork.kernel.org/project/linux-kbuild/patch/20191029150119.19823-1-e5ten.arch@gmail.com/raw/) that would make it work with byacc instead of bison. (Thanks to E5ten for this)
 
@@ -16,4 +16,4 @@ For kernel 5.4, you'll need this command:
 
 For kernels > 5.7, you'll need this instead:
 
-`gmake YACC=yacc LLVM=1 -j "$(nproc)"`
+`gmake YACC=yacc LLVM=1 LLVM_IAS=1 -j "$(nproc)"`
