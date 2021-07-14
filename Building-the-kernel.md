@@ -10,10 +10,10 @@ You also need to [download a patch](https://patchwork.kernel.org/project/linux-k
 ```
 To use `gmake menuconfig`, you may also need `netbsd-curses` (or `ncurses` for its GNU counterpart).
 
-For kernel 5.4, you'll need this command:
+For kernel 5.6 and older, you'll need this command:
 
 `gmake YACC=yacc CC=cc HOSTCC=cc -j "$(nproc)"`
 
-For kernels > 5.7, you'll need this instead:
+For kernels 5.7 and later, you'll need this instead:
 
 `gmake YACC=yacc LLVM=1 LLVM_IAS=1 -j "$(nproc)"`
