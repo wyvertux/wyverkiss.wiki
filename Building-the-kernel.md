@@ -20,4 +20,4 @@ For kernels 5.7 and later, you'll need this instead:
 
 Since version `5.10`, you may also need to do this sed call:
 
-`sed -i 's/$(LIBELF_FLAGS)/$(LIBELF_FLAGS) -D__always_inline=inline/' tools/objtool/Makefile
+`sed -i 's/$(LIBELF_FLAGS)/$(LIBELF_FLAGS) -D__always_inline=inline/' tools/objtool/Makefile`
