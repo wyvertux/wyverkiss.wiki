@@ -17,3 +17,7 @@ For kernel 5.6 and older, you'll need this command:
 For kernels 5.7 and later, you'll need this instead:
 
 `gmake YACC=yacc LLVM=1 LLVM_IAS=1 -j "$(nproc)"`
+
+Since version `5.10`, you may also need to do this sed call:
+
+`sed -i 's/$(LIBELF_FLAGS)/$(LIBELF_FLAGS) -D__always_inline=inline/' tools/objtool/Makefile
